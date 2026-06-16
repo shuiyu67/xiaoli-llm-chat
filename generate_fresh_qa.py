@@ -171,8 +171,8 @@ def main():
     print(f"去重指纹池: {len(existing_fps)} 个")
     
     # ====== 参数 ======
-    TARGET = 100000          # 目标 10 万条全新问答
-    BATCH_SIZE = 10          # 每批次生成 10 条
+    TARGET = 500000          # 目标 50 万条全新问答
+    BATCH_SIZE = 15          # 每批次生成 15 条（更多问题，效率更高）
     BATCHES_PER_SAVE = 20    # 每 20 批次保存一次
     MAX_WORKERS = 5          # Astron 5并发
     

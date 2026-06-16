@@ -11,6 +11,9 @@ mega_interim_*.json
 essay_interim_*.json
 checkpoints_v2/
 high_temp_outputs/
+diverse_answers/
+fresh_qa_outputs/
+multiturn_outputs/
 old_ckpts/
 backup_old_arch/
 
