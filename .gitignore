@@ -44,24 +44,10 @@ xiaoli_data_optimized*.json
 xiaoli_riddle*.json
 xiaoli_final*.json
 
-# 旧版脚本（不再使用）
-generate_math*.py
-generate_mimo*.py
-generate_m3ke*.py
-generate_mega*.py
-generate_memory*.py
-generate_essays*.py
-generate_cot*.py
-generate_more_data*.py
-generate_offline*.py
-gen_*.py
-distill_*.py
-analyze_*.py
-merge_and_retrain*.sh
-run_all_batches*.sh
-watchdog*.py
-test_epoch*.py
-test_ood*.py
+# 测试输出
+test_*.json
+test_*.py
+/var/folders
 
 # 旧版配置文件
 cot_*.json
