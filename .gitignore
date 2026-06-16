@@ -2,8 +2,9 @@
 __pycache__/
 *.pyc
 *.log
+# 模型文件 — 只追踪发布版本
 *.pth
-*.pth.*
+!/llm_model_v2_resume_epoch_7.pth
 /tmp/
 
 # 中间数据（旧版临时文件）
