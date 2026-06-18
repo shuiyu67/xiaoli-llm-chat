@@ -217,13 +217,13 @@ def main():
     print(f"  训练集: {len(train_set)}条 | 验证集: {len(val_set)}条")
     
     # ====== 加载固定vocab ======
-    vocab_path = os.path.join(model_dir, 'vocab_v2.json')
+    vocab_path = os.path.join(model_dir, 'vocab.json')
     if not os.path.exists(vocab_path):
-        print("❌ 未找到 vocab_v2.json，请先运行固定vocab生成脚本")
+        print("❌ 未找到 vocab.json，请先运行BPE词表生成脚本")
         return
     with open(vocab_path, 'r', encoding='utf-8') as f:
         vocab = json.load(f)
-    print(f"词汇表: {len(vocab)} (固定, 来自 vocab_v2.json)")
+    print(f"词汇表: {len(vocab)} (BPE, 来自 vocab.json)")
     # 同步tokenizer（新字符映射为UNK）
     tokenizer_instance.char_to_id = vocab.copy()
     tokenizer_instance.id_to_char = {v: k for k, v in vocab.items()}

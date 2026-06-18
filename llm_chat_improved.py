@@ -786,7 +786,17 @@ class LLMChat:
                 outputs = self.model(seq)
                 
                 # 获取最后一个时间步的预测
-                next_token_logits = outputs[0, -1, :] / temperature
+                logits = outputs[0, -1, :]
+                
+                # 温度=0 → greedy解码（取概率最高的token）
+                if temperature == 0:
+                    next_token = torch.argmax(logits).item()
+                    generated.append(next_token)
+                    new_token = torch.tensor([[next_token]], device=self.device)
+                    input_tensor = torch.cat([input_tensor, new_token], dim=1)
+                    continue
+                
+                next_token_logits = logits / temperature
                 
                 # === 重复惩罚 ===
                 # 1. 对最近生成的token进行惩罚（更强）
