@@ -12,4 +12,4 @@ tasks:
       PYTHONUNBUFFERED: "1"
     commands:
       - cd /workspace && git clone https://cnb.cool/ETeam_sy/xiaoli-llm-chat.git
-      - cd xiaoli-llm-chat && python3 scripts/train_cnb.py --epochs 50 --batch_size 16
+      - cd xiaoli-llm-chat && python3 scripts/train_cnb.py --epochs 100 --batch_size 16
