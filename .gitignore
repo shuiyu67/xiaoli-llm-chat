@@ -1,3 +1,4 @@
+# 已跟踪
 # 缓存和日志
 __pycache__/
 *.pyc
@@ -45,3 +46,16 @@ mimo_*.log
 knowledge_*.log
 train_*.log
 web_server*.log
+# CNB 配置 — 强制跟踪关键文件
+.ide/
+!/.ide/Dockerfile
+!/.cnb.yml
+
+# 训练输出目录
+general_outputs/
+high_temp_outputs/
+multiturn_outputs/
+
+# 本地临时
+fun_test.py
+*.log
